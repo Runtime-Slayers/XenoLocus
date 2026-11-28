@@ -1,0 +1,17 @@
+cff-version: 1.2.0
+message: "If you use XenoLocus in your research, please cite it using these metadata."
+type: software
+title: "XenoLocus: Reference-Free Horizontal Gene Transfer and Mobile Genetic Element Detection via Multi-Scale Compositional Divergence Tensors"
+version: 0.1.0
+date-released: 2026-11-27
+license: MIT
+repository-code: "https://github.com/xenolocus-org/xenolocus"
+keywords:
+  - horizontal gene transfer
+  - genomic islands
+  - mobile genetic elements
+  - Jensen-Shannon divergence
+  - spectral graph diffusion
+  - computational biology
+authors:
+  - name: "XenoLocus Development Team"

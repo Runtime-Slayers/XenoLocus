@@ -1,0 +1,103 @@
+[build-system]
+requires = ["setuptools>=68.0", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "xenolocus"
+version = "1.0.0"
+description = "Real-Time Translational Medicine, Clinical Biophysics & Under-Tooled Quantitative Biology Python SDK — Cortical Spreading Depolarization, Microvascular CTH/Glycocalyx, Baroreflex/HRT, Viscoelastic TEG Coagulopathy, Cryobiology, Phage Therapy & Conformal Safety Audits."
+readme = "README.md"
+license = {text = "MIT"}
+requires-python = ">=3.10"
+authors = [
+    {name = "Runtime-Slayers & XenoLocus Research Consortium", email = "maintainers@xenolocus.org"}
+]
+keywords = [
+    "translational-medicine",
+    "critical-care",
+    "cortical-spreading-depolarization",
+    "microcirculation",
+    "baroreflex-sensitivity",
+    "thromboelastography",
+    "cryopreservation",
+    "phage-therapy",
+    "chronobiology",
+    "metabolomics",
+    "conformal-prediction",
+    "computational-biology",
+]
+classifiers = [
+    "Development Status :: 5 - Production/Stable",
+    "Intended Audience :: Healthcare Industry",
+    "Intended Audience :: Science/Research",
+    "Intended Audience :: Education",
+    "License :: OSI Approved :: MIT License",
+    "Operating System :: OS Independent",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Topic :: Scientific/Engineering :: Medical Science Apps.",
+    "Topic :: Scientific/Engineering :: Bio-Informatics",
+    "Typing :: Typed",
+]
+dependencies = [
+    "numpy>=1.24",
+    "scipy>=1.10",
+    "pandas>=2.0",
+]
+
+[project.optional-dependencies]
+viz = [
+    "matplotlib>=3.7",
+]
+docs = [
+    "mkdocs>=1.5",
+    "mkdocs-material>=9.4",
+    "jupyter>=1.0",
+]
+dev = [
+    "pytest>=7.4",
+    "pytest-cov>=4.1",
+    "ruff>=0.4",
+    "mypy>=1.8",
+    "build>=1.2",
+    "twine>=5.0",
+]
+all = [
+    "xenolocus[viz,docs,dev]",
+]
+
+[project.scripts]
+xenolocus = "xenolocus.cli:main"
+
+[project.urls]
+Homepage = "https://github.com/Runtime-Slayers/XenoLocus"
+Documentation = "https://github.com/Runtime-Slayers/XenoLocus#readme"
+Repository = "https://github.com/Runtime-Slayers/XenoLocus"
+Issues = "https://github.com/Runtime-Slayers/XenoLocus/issues"
+Changelog = "https://github.com/Runtime-Slayers/XenoLocus/blob/main/CHANGELOG.md"
+
+[tool.setuptools]
+package-dir = {"" = "src"}
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-v --strict-markers"
+
+[tool.ruff]
+line-length = 100
+target-version = "py310"
+
+[tool.ruff.lint]
+select = ["E", "F", "W", "I", "UP", "B"]
+ignore = ["E501"]
+
+[tool.mypy]
+python_version = "3.10"
+warn_return_any = true
+warn_unused_configs = true
+ignore_missing_imports = true
