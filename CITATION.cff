@@ -1,17 +1,26 @@
 cff-version: 1.2.0
-message: "If you use XenoLocus in your research, please cite it using these metadata."
+message: "If you use XenoLocus in academic or clinical research, please cite it using the metadata from this file."
 type: software
-title: "XenoLocus: Reference-Free Horizontal Gene Transfer and Mobile Genetic Element Detection via Multi-Scale Compositional Divergence Tensors"
-version: 0.1.0
-date-released: 2026-11-27
+title: "XenoLocus: Real-Time Translational Medicine, Clinical Biophysics & Under-Tooled Quantitative Biology Python SDK"
+version: 1.0.0
+date-released: 2026-11-30
 license: MIT
-repository-code: "https://github.com/xenolocus-org/xenolocus"
+repository-code: "https://github.com/Runtime-Slayers/XenoLocus"
+url: "https://pypi.org/project/xenolocus/"
 keywords:
-  - horizontal gene transfer
-  - genomic islands
-  - mobile genetic elements
-  - Jensen-Shannon divergence
-  - spectral graph diffusion
-  - computational biology
+  - translational-medicine
+  - critical-care
+  - cortical-spreading-depolarization
+  - microcirculation
+  - baroreflex-sensitivity
+  - thromboelastography
+  - cryopreservation
+  - phage-therapy
+  - chronobiology
+  - metabolomics
+  - conformal-prediction
+  - computational-biology
+  - bioinformatics
 authors:
-  - name: "XenoLocus Development Team"
+  - name: "Runtime-Slayers"
+  - name: "XenoLocus Research Consortium"

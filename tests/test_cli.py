@@ -17,6 +17,12 @@ class TestCLI(unittest.TestCase):
     """Verify all CLI subcommands, file outputs, stdin piping, and error exit codes."""
 
     def test_info_subcommand(self) -> None:
+        import xenolocus as xl
+
+        repo_root = Path(__file__).resolve().parents[1]
+        self.assertTrue((repo_root / "src" / "xenolocus" / "py.typed").is_file())
+        self.assertTrue((repo_root / "src" / "xenolocus" / "__main__.py").is_file())
+        self.assertIn(f'version = "{xl.__version__}"', (repo_root / "pyproject.toml").read_text(encoding="utf-8"))
         code = cli_main(["info"])
         self.assertEqual(code, 0)
 

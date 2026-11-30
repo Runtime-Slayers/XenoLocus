@@ -1,18 +1,23 @@
 # XenoLocus (`xenolocus` v1.0.0)
 
+[![PyPI version](https://img.shields.io/pypi/v/xenolocus.svg)](https://pypi.org/project/xenolocus/)
+[![Python versions](https://img.shields.io/pypi/pyversions/xenolocus.svg)](https://pypi.org/project/xenolocus/)
+[![License](https://img.shields.io/github/license/Runtime-Slayers/XenoLocus.svg)](https://github.com/Runtime-Slayers/XenoLocus/blob/main/LICENSE)
+[![Downloads](https://static.pepy.tech/badge/xenolocus)](https://pepy.tech/project/xenolocus)
+
 <p align="center">
-  <a href="LICENSE"><img src="https://img.shields.io/badge/License-MIT-blue.svg?style=for-the-badge&logo=opensourceinitiative&logoColor=white" alt="GitHub License"></a>
-  <a href="https://www.python.org/"><img src="https://img.shields.io/badge/Python-3.10%20%7C%203.11%20%7C%203.12-3776AB.svg?style=for-the-badge&logo=python&logoColor=white" alt="Python Version"></a>
-  <a href="https://github.com/Runtime-Slayers/XenoLocus/actions/workflows/ci.yml"><img src="https://img.shields.io/badge/CI%20Status-Passing%20(Multi--OS)-success.svg?style=for-the-badge&logo=githubactions&logoColor=white" alt="CI Status"></a>
-  <a href="https://pypi.org/project/xenolocus/"><img src="https://img.shields.io/badge/PyPI-xenolocus%20v1.0.0-brightgreen.svg?style=for-the-badge&logo=pypi&logoColor=white" alt="PyPI Package"></a>
-  <a href="https://github.com/Runtime-Slayers/XenoLocus"><img src="https://img.shields.io/badge/Modules-20%20Domains%20%2B%20MedGuard-8A2BE2.svg?style=for-the-badge" alt="Architecture"></a>
+  <a href="https://github.com/Runtime-Slayers/XenoLocus/blob/main/LICENSE"><img src="https://img.shields.io/badge/License-MIT-blue.svg?style=for-the-badge&logo=opensourceinitiative&logoColor=white" alt="MIT License"></a>
+  <a href="https://pypi.org/project/xenolocus/"><img src="https://img.shields.io/badge/Python-3.10%20%7C%203.11%20%7C%203.12%20%7C%203.13-3776AB.svg?style=for-the-badge&logo=python&logoColor=white" alt="Supported Python Versions: 3.10 through 3.13"></a>
+  <a href="https://github.com/Runtime-Slayers/XenoLocus/actions/workflows/ci.yml"><img src="https://img.shields.io/github/actions/workflow/status/Runtime-Slayers/XenoLocus/ci.yml?branch=main&style=for-the-badge&logo=githubactions&logoColor=white&label=CI%20Status" alt="GitHub Actions CI Status"></a>
+  <a href="https://pypi.org/project/xenolocus/"><img src="https://img.shields.io/badge/PyPI-xenolocus%20v1.0.0-brightgreen.svg?style=for-the-badge&logo=pypi&logoColor=white" alt="PyPI Package Published"></a>
+  <a href="https://github.com/Runtime-Slayers/XenoLocus"><img src="https://img.shields.io/badge/Modules-20%20Domains%20%2B%20MedGuard-8A2BE2.svg?style=for-the-badge" alt="20 Domains plus MedGuard Architecture"></a>
 </p>
 
 <p align="center">
-  <a href="tests/test_medical_modules.py"><img src="https://img.shields.io/badge/Verification%20Suite-61%2F61%20Passed%20(100%25)-0D9488.svg?style=for-the-badge&logo=checkmarx&logoColor=white" alt="Test Suite"></a>
-  <a href="src/xenolocus/medguard/__init__.py"><img src="https://img.shields.io/badge/Safety%20Audits-SHA--256%20Cryptographic-EA580C.svg?style=for-the-badge&logo=securityscorecard&logoColor=white" alt="Safety Guardrails"></a>
-  <a href="src/xenolocus/medguard/__init__.py"><img src="https://img.shields.io/badge/Conformal%20Guarantees-Distribution--Free-2563EB.svg?style=for-the-badge" alt="Conformal Prediction"></a>
-  <a href="https://github.com/Runtime-Slayers"><img src="https://img.shields.io/badge/Organization-Runtime--Slayers-DC2626.svg?style=for-the-badge&logo=github&logoColor=white" alt="Organization"></a>
+  <a href="https://github.com/Runtime-Slayers/XenoLocus/blob/main/tests/test_medical_modules.py"><img src="https://img.shields.io/badge/Verification%20Suite-61%2F61%20Passed%20(100%25)-0D9488.svg?style=for-the-badge&logo=checkmarx&logoColor=white" alt="61 of 61 Verification Tests Passed"></a>
+  <a href="https://github.com/Runtime-Slayers/XenoLocus/blob/main/src/xenolocus/medguard/__init__.py"><img src="https://img.shields.io/badge/Safety%20Audits-SHA--256%20Cryptographic-EA580C.svg?style=for-the-badge&logo=securityscorecard&logoColor=white" alt="SHA-256 Cryptographic Safety Guardrails"></a>
+  <a href="https://github.com/Runtime-Slayers/XenoLocus/blob/main/src/xenolocus/medguard/__init__.py"><img src="https://img.shields.io/badge/Conformal%20Guarantees-Distribution--Free-2563EB.svg?style=for-the-badge" alt="Distribution-Free Conformal Prediction"></a>
+  <a href="https://github.com/Runtime-Slayers"><img src="https://img.shields.io/badge/Organization-Runtime--Slayers-DC2626.svg?style=for-the-badge&logo=github&logoColor=white" alt="Runtime-Slayers GitHub Organization"></a>
 </p>
 
 > **Real-Time Translational Medicine, Clinical Biophysics & Under-Tooled Quantitative Biology Python SDK**  
@@ -20,16 +25,45 @@
 
 ---
 
+## Installation
+
+Install `xenolocus` directly from [PyPI](https://pypi.org/project/xenolocus/) (requires Python >= 3.10; NumPy, SciPy, and Pandas are installed automatically):
+
+```bash
+pip install xenolocus
+```
+
+Optional visualization support (`matplotlib` for generating 6-panel dashboards):
+
+```bash
+pip install "xenolocus[viz]"
+```
+
+Verify installation immediately in a terminal or Python console:
+
+```bash
+python -m xenolocus self-test
+python -c "import xenolocus as xl; print(xl.__version__, xl.snippets.self_test()['status'])"
+```
+
+See [Installation & Distribution](#5-installation--distribution) for GitHub and editable developer installation options.
+
+---
+
 ## Table of Contents
+- [Installation](#installation)
 1. [Why XenoLocus Exists](#1-why-xenolocus-exists)
 2. [Systematic Comparison with Existing Frameworks](#2-systematic-comparison-with-existing-frameworks)
+   - [Key Features](#key-features)
 3. [Foundational Novelties & All 20 Modules](#3-foundational-novelties--all-20-modules)
 4. [Real-Time Clinical & Research Pipeline Architecture](#4-real-time-clinical--research-pipeline-architecture)
 5. [Installation & Distribution](#5-installation--distribution)
 6. [Command-Line Interface & Built-In Snippets](#6-command-line-interface--built-in-snippets)
+   - [Quickstart](#quickstart)
 7. [Comprehensive Verification Suite & Visual Showcase](#7-comprehensive-verification-suite--visual-showcase)
 8. [Repository Layout](#8-repository-layout)
 9. [License](#9-license)
+- [Citation](#citation)
 
 ---
 
@@ -60,6 +94,8 @@ Standard biomedical Python ecosystems are overwhelmingly concentrated on common 
 | **Safety Assurance & Clinical Traceability** | ❌ Silent NaNs | ❌ Silent NaNs | ❌ Silent NaNs | ⚠️ Opaque | **✅ `ClinicalBoundsError` + Conformal + SHA-256 Audit** |
 
 ---
+
+## Key Features
 
 ## 3. Foundational Novelties & All 20 Modules
 
@@ -145,6 +181,22 @@ xenolocus show-snippet 01_neuro_icu_csd_monitor
 xenolocus run-snippet 04_trauma_teg_coagulopathy
 ```
 
+## Quickstart
+
+### Interactive Python Console (REPL)
+
+After `pip install xenolocus`, open any Python console (`python` or IPython/Jupyter) and run:
+
+```python
+>>> import xenolocus as xl
+>>> xl.__version__
+'1.0.0'
+>>> len(xl.MODULES)
+20
+>>> xl.snippets.self_test()["status"]
+'PASS'
+```
+
 ### Python SDK Quickstart
 
 ```python
@@ -174,9 +226,9 @@ print("Phenotype:", teg.phenotype, "Action:", teg.recommended_action)
 PYTHONPATH=src pytest -W error -v
 ```
 
-![XenoLocus SDK Showcase](examples/xenolocus_sdk_showcase.png)
+![XenoLocus 6-Panel Visual Showcase covering Neuro-ICU CSD detection, Sepsis Microcirculation CTH/PBR, Autonomic BRS/HRT, Viscoelastic TEG Coagulopathy, Cryobiology Permeability, and Phage Virulence](https://raw.githubusercontent.com/Runtime-Slayers/XenoLocus/main/examples/xenolocus_sdk_showcase.png)
 
-* Rendered figures: [`examples/xenolocus_sdk_showcase.png`](examples/xenolocus_sdk_showcase.png) and [`examples/xenolocus_sdk_showcase.pdf`](examples/xenolocus_sdk_showcase.pdf).
+* Rendered figures: [`examples/xenolocus_sdk_showcase.png`](https://github.com/Runtime-Slayers/XenoLocus/blob/main/examples/xenolocus_sdk_showcase.png) and [`examples/xenolocus_sdk_showcase.pdf`](https://github.com/Runtime-Slayers/XenoLocus/blob/main/examples/xenolocus_sdk_showcase.pdf).
 
 ---
 
@@ -229,5 +281,22 @@ XenoLocus/
 
 ## 9. License
 
-XenoLocus is released under the [MIT License](LICENSE).  
+XenoLocus is released under the [MIT License](https://github.com/Runtime-Slayers/XenoLocus/blob/main/LICENSE).  
 Copyright (c) 2026 [Runtime-Slayers](https://github.com/Runtime-Slayers) & XenoLocus Research Consortium.
+
+---
+
+## Citation
+
+If you use XenoLocus in academic or clinical research, please cite (or use GitHub's **Cite this repository** button powered by [`CITATION.cff`](https://github.com/Runtime-Slayers/XenoLocus/blob/main/CITATION.cff)):
+
+```bibtex
+@software{xenolocus_2026,
+  author       = {{Runtime-Slayers} and {XenoLocus Research Consortium}},
+  title        = {{XenoLocus: Real-Time Translational Medicine, Clinical Biophysics \& Under-Tooled Quantitative Biology Python SDK}},
+  year         = {2026},
+  version      = {1.0.0},
+  url          = {https://github.com/Runtime-Slayers/XenoLocus},
+  note         = {PyPI: https://pypi.org/project/xenolocus/}
+}
+```

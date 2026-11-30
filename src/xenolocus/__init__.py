@@ -1,5 +1,15 @@
 """XenoLocus v1.0.0: Real-Time Translational Medicine & Quantitative Biology Suite.
 
+Quick Console Usage:
+    >>> import xenolocus as xl
+    >>> xl.__version__
+    '1.0.0'
+    >>> xl.snippets.self_test()["status"]
+    'PASS'
+
+CLI:
+    $ python -m xenolocus self-test
+
 Unifies twenty genuinely underserved medical, clinical-biophysical, and
 quantitative biology domains under one lightweight pure-Python namespace
 (NumPy, SciPy, Pandas — zero C/C++ build dependencies), fortified with

@@ -152,7 +152,7 @@ def detect_biological_rhythm(
     y_centered = y - np.mean(y)
 
     # Lomb-Scargle handles arbitrarily gapped / uneven sampling naturally
-    pgram = lombscargle(t, y_centered, ang_freqs, precenter=False, normalize=True)
+    pgram = lombscargle(t, y_centered, ang_freqs, normalize=True)
     best_period = float(periods[int(np.argmax(pgram))])
     obs_peak = float(np.max(pgram))
 
@@ -163,7 +163,7 @@ def detect_biological_rhythm(
     exceed = 0
     for _ in range(n_permutations):
         y_perm = rng.permutation(y_centered)
-        perm_max = float(np.max(lombscargle(t, y_perm, ang_freqs, precenter=False, normalize=True)))
+        perm_max = float(np.max(lombscargle(t, y_perm, ang_freqs, normalize=True)))
         if perm_max >= obs_peak:
             exceed += 1
     p_val = float((exceed + 1.0) / (n_permutations + 1.0))

@@ -25,20 +25,38 @@ keywords = [
     "metabolomics",
     "conformal-prediction",
     "computational-biology",
+    "bioinformatics",
+    "biomedical",
+    "genomics",
+    "neuroscience",
+    "electrocardiography",
+    "eeg",
+    "pharmacokinetics",
+    "systems-biology",
+    "biophysics",
+    "horizontal-gene-transfer",
+    "metabolic-modeling",
+    "clinical-decision-support",
 ]
 classifiers = [
     "Development Status :: 5 - Production/Stable",
     "Intended Audience :: Healthcare Industry",
     "Intended Audience :: Science/Research",
+    "Intended Audience :: Developers",
     "Intended Audience :: Education",
     "License :: OSI Approved :: MIT License",
     "Operating System :: OS Independent",
     "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3 :: Only",
     "Programming Language :: Python :: 3.10",
     "Programming Language :: Python :: 3.11",
     "Programming Language :: Python :: 3.12",
+    "Programming Language :: Python :: 3.13",
+    "Topic :: Scientific/Engineering",
     "Topic :: Scientific/Engineering :: Medical Science Apps.",
     "Topic :: Scientific/Engineering :: Bio-Informatics",
+    "Topic :: Scientific/Engineering :: Mathematics",
+    "Topic :: Scientific/Engineering :: Physics",
     "Typing :: Typed",
 ]
 dependencies = [
@@ -75,14 +93,19 @@ xenolocus = "xenolocus.cli:main"
 Homepage = "https://github.com/Runtime-Slayers/XenoLocus"
 Documentation = "https://github.com/Runtime-Slayers/XenoLocus#readme"
 Repository = "https://github.com/Runtime-Slayers/XenoLocus"
+PyPI = "https://pypi.org/project/xenolocus/"
 Issues = "https://github.com/Runtime-Slayers/XenoLocus/issues"
 Changelog = "https://github.com/Runtime-Slayers/XenoLocus/blob/main/CHANGELOG.md"
+Download = "https://pypi.org/project/xenolocus/#files"
 
 [tool.setuptools]
 package-dir = {"" = "src"}
 
 [tool.setuptools.packages.find]
 where = ["src"]
+
+[tool.setuptools.package-data]
+xenolocus = ["py.typed"]
 
 [tool.pytest.ini_options]
 testpaths = ["tests"]

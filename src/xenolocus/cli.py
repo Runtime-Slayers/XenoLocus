@@ -32,6 +32,8 @@ from xenolocus.io.parsers import read_fasta, write_fasta
 
 
 def _build_parser() -> argparse.ArgumentParser:
+    from xenolocus import __version__
+
     parser = argparse.ArgumentParser(
         prog="xenolocus",
         description=(
@@ -40,7 +42,7 @@ def _build_parser() -> argparse.ArgumentParser:
             "Divergence Tensors and Spectral Boundary Refinement."
         ),
     )
-    parser.add_argument("--version", action="version", version="xenolocus 1.0.0")
+    parser.add_argument("--version", action="version", version=f"xenolocus {__version__}")
     parser.add_argument("-v", "--verbose", action="store_true", help="Enable verbose stderr diagnostics.")
     parser.add_argument("-q", "--quiet", action="store_true", help="Suppress non-essential stdout messages.")
     subparsers = parser.add_subparsers(dest="command", required=True)
