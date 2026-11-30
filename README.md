@@ -3,7 +3,6 @@
 [![PyPI version](https://img.shields.io/pypi/v/xenolocus.svg)](https://pypi.org/project/xenolocus/)
 [![Python versions](https://img.shields.io/pypi/pyversions/xenolocus.svg)](https://pypi.org/project/xenolocus/)
 [![License](https://img.shields.io/github/license/Runtime-Slayers/XenoLocus.svg)](https://github.com/Runtime-Slayers/XenoLocus/blob/main/LICENSE)
-[![Downloads](https://static.pepy.tech/badge/xenolocus)](https://pepy.tech/project/xenolocus)
 
 <p align="center">
   <a href="https://github.com/Runtime-Slayers/XenoLocus/blob/main/LICENSE"><img src="https://img.shields.io/badge/License-MIT-blue.svg?style=for-the-badge&logo=opensourceinitiative&logoColor=white" alt="MIT License"></a>
