@@ -1,7 +1,7 @@
 # XenoLocus (`xenolocus` v1.0.0)
 
 <!-- STANDARDS_BADGES_START -->
-[![CI](https://github.com/Runtime-Slayers/XenoLocus/actions/workflows/ci.yml/badge.svg)](https://github.com/Runtime-Slayers/XenoLocus/actions/workflows/ci.yml)
+
 [![CodeQL](https://github.com/Runtime-Slayers/XenoLocus/actions/workflows/codeql.yml/badge.svg)](https://github.com/Runtime-Slayers/XenoLocus/actions/workflows/codeql.yml)
 [![OpenSSF Scorecard](https://api.scorecard.dev/projects/github.com/Runtime-Slayers/XenoLocus/badge)](https://scorecard.dev/viewer/?uri=github.com/Runtime-Slayers/XenoLocus)
 [![fair-software.eu (4/5)](https://img.shields.io/badge/fair--software.eu-%E2%97%8F%20%20%E2%97%8F%20%20%E2%97%8F%20%20%E2%97%8F%20%20%E2%97%8B-yellowgreen)](https://fair-software.eu)
