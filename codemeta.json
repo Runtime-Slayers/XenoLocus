@@ -70,5 +70,17 @@
       "version": ">=2.0,<3.0",
       "url": "https://pypi.org/project/pandas/2.0.0/"
     }
-  ]
+  ],
+  "relatedLink": [
+    "https://github.com/biopython/biopython",
+    "https://github.com/scverse/scanpy",
+    "https://github.com/mne-tools/mne-python",
+    "https://github.com/neuropsychology/NeuroKit",
+    "https://github.com/PIA-Group/BioSPPy"
+  ],
+  "supportingData": {
+    "@type": "DataFeed",
+    "name": "XenoLocus built-in synthetic clinical & biophysics datasets",
+    "url": "https://github.com/Runtime-Slayers/XenoLocus/tree/main/src/xenolocus/datasets"
+  }
 }
