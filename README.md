@@ -299,6 +299,16 @@ XenoLocus/
 
 ---
 
+## Related Software
+
+XenoLocus complements—rather than replaces—the following open-source biomedical and physiological Python libraries:
+
+* [Biopython](https://github.com/biopython/biopython) — Biological computation and sequence analysis
+* [Scanpy](https://github.com/scverse/scanpy) — Single-cell analysis in Python
+* [MNE-Python](https://github.com/mne-tools/mne-python) — MEG, EEG, and neurophysiological data exploration
+* [NeuroKit2](https://github.com/neuropsychology/NeuroKit) — Physiological signal processing (ECG, HRV, EDA, EEG)
+* [BioSPPy](https://github.com/PIA-Group/BioSPPy) — Biosignal processing toolbox
+
 ## 9. License
 
 XenoLocus is released under the [MIT License](https://github.com/Runtime-Slayers/XenoLocus/blob/main/LICENSE).  
