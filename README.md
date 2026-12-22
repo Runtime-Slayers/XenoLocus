@@ -309,6 +309,15 @@ XenoLocus complements—rather than replaces—the following open-source biomedi
 * [NeuroKit2](https://github.com/neuropsychology/NeuroKit) — Physiological signal processing (ECG, HRV, EDA, EEG)
 * [BioSPPy](https://github.com/PIA-Group/BioSPPy) — Biosignal processing toolbox
 
+## Related Data & Synthetic Benchmarks
+
+XenoLocus ships with deterministic synthetic physiological generators and does not require downloading external patient data to run its test suite:
+
+* **Built-in dataset generators:** [`src/xenolocus/datasets/`](https://github.com/Runtime-Slayers/XenoLocus/tree/main/src/xenolocus/datasets) — Synthetic generators for neuro-ICU DC-ECoG, microvascular CTH/PBR, TEG coagulation curves, and quantitative biology benchmarks
+* **Rendered showcase outputs:** [`examples/xenolocus_sdk_showcase.png`](https://github.com/Runtime-Slayers/XenoLocus/blob/main/examples/xenolocus_sdk_showcase.png) and [`examples/xenolocus_sdk_showcase.pdf`](https://github.com/Runtime-Slayers/XenoLocus/blob/main/examples/xenolocus_sdk_showcase.pdf)
+
+*(If you also validate against any public external datasets—such as [PhysioNet](https://physionet.org/) or a Zenodo record—add their direct DOIs or URLs here.)*
+
 ## 9. License
 
 XenoLocus is released under the [MIT License](https://github.com/Runtime-Slayers/XenoLocus/blob/main/LICENSE).  
