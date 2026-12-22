@@ -3,11 +3,15 @@
   "@type": "SoftwareSourceCode",
   "name": "XenoLocus: Real-Time Translational Medicine, Clinical Biophysics & Under-Tooled Quantitative Biology Python SDK",
   "description": "Real-Time Translational Medicine, Clinical Biophysics & Under-Tooled Quantitative Biology Python SDK (Neuro-ICU CSD, Microvascular CTH/Glycocalyx, Autonomic BRS/HRT, TEG Coagulopathy, Cryobiology, Phage Therapy & Conformal Audits)",
+  "applicationCategory": "Bioinformatics",
   "codeRepository": "https://github.com/Runtime-Slayers/XenoLocus",
   "issueTracker": "https://github.com/Runtime-Slayers/XenoLocus/issues",
   "version": "1.0.0",
-  "dateModified": "2026-12-22",
+  "developmentStatus": "active",
   "dateCreated": "2026-12-22",
+  "dateModified": "2026-12-22",
+  "datePublished": "2026-12-22",
+  "releaseNotes": "Initial 1.0.0 release.",
   "author": [
     {
       "@type": "Person",
@@ -33,7 +37,13 @@
     }
   ],
   "license": "https://spdx.org/licenses/MIT",
-  "programmingLanguage": "Python",
+  "programmingLanguage": "Python 3",
+  "runtimePlatform": "Python >= 3.10",
+  "operatingSystem": [
+    "Linux",
+    "Windows",
+    "macOS"
+  ],
   "keywords": [
     "translational-medicine",
     "critical-care",
@@ -69,6 +79,18 @@
       "name": "pandas",
       "version": ">=2.0,<3.0",
       "url": "https://pypi.org/project/pandas/2.0.0/"
+    },
+    {
+      "@type": "SoftwareApplication",
+      "name": "matplotlib",
+      "version": ">=3.7,<4.0",
+      "url": "https://pypi.org/project/matplotlib/3.7.0/"
+    },
+    {
+      "@type": "SoftwareApplication",
+      "name": "jupyter",
+      "version": ">=1.0,<2.0",
+      "url": "https://pypi.org/project/jupyter/1.0.0/"
     }
   ],
   "relatedLink": [
