@@ -32,10 +32,31 @@ keywords:
 references:
   - type: software
     title: "Biopython"
+    authors:
+      - name: "Biopython Contributors"
     repository-code: "https://github.com/biopython/biopython"
   - type: software
+    title: "Scanpy"
+    authors:
+      - name: "Scanpy Contributors"
+    repository-code: "https://github.com/scverse/scanpy"
+  - type: software
     title: "MNE-Python"
+    authors:
+      - name: "MNE-Python Developers"
     repository-code: "https://github.com/mne-tools/mne-python"
   - type: software
     title: "NeuroKit2"
+    authors:
+      - name: "NeuroKit2 Contributors"
     repository-code: "https://github.com/neuropsychology/NeuroKit"
+  - type: software
+    title: "BioSPPy"
+    authors:
+      - name: "BioSPPy Contributors"
+    repository-code: "https://github.com/PIA-Group/BioSPPy"
+  - type: dataset
+    title: "XenoLocus built-in synthetic clinical & biophysics datasets"
+    authors:
+      - name: "Runtime-Slayers & XenoLocus Research Consortium"
+    url: "https://github.com/Runtime-Slayers/XenoLocus/tree/main/src/xenolocus/datasets"
