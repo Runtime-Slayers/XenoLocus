@@ -29,3 +29,13 @@ keywords:
   - "conformal-prediction"
   - "computational-biology"
   - "bioinformatics"
+references:
+  - type: software
+    title: "Biopython"
+    repository-code: "https://github.com/biopython/biopython"
+  - type: software
+    title: "MNE-Python"
+    repository-code: "https://github.com/mne-tools/mne-python"
+  - type: software
+    title: "NeuroKit2"
+    repository-code: "https://github.com/neuropsychology/NeuroKit"
