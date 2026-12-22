@@ -5,6 +5,7 @@
 [![CodeQL](https://github.com/Runtime-Slayers/XenoLocus/actions/workflows/codeql.yml/badge.svg)](https://github.com/Runtime-Slayers/XenoLocus/actions/workflows/codeql.yml)
 [![OpenSSF Scorecard](https://api.scorecard.dev/projects/github.com/Runtime-Slayers/XenoLocus/badge)](https://scorecard.dev/viewer/?uri=github.com/Runtime-Slayers/XenoLocus)
 [![fair-software.eu (4/5)](https://img.shields.io/badge/fair--software.eu-%E2%97%8F%20%20%E2%97%8F%20%20%E2%97%8F%20%20%E2%97%8F%20%20%E2%97%8B-yellowgreen)](https://fair-software.eu)
+[![FAIR checklist badge](https://fairsoftwarechecklist.net/badge.svg)](https://fairsoftwarechecklist.net/v0.2?f=21&a=32112&i=32322&r=123)
 [![REUSE status](https://api.reuse.software/badge/github.com/Runtime-Slayers/XenoLocus)](https://api.reuse.software/info/github.com/Runtime-Slayers/XenoLocus)
 [![codecov](https://codecov.io/gh/Runtime-Slayers/XenoLocus/graph/badge.svg)](https://codecov.io/gh/Runtime-Slayers/XenoLocus)
 [![Ruff](https://img.shields.io/endpoint?url=https://raw.githubusercontent.com/astral-sh/ruff/main/assets/badge/v2.json)](https://github.com/astral-sh/ruff)
